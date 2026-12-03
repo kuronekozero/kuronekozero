@@ -72,8 +72,4 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/kuronekozero?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/followers/kuronekozero?label=Followers&style=flat-square&color=4894e0&labelColor=161b22" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/followers/kuronekozero?label=Followers&style=flat-square&color=0969da&labelColor=eaeef2" /><img alt="Followers" src="https://img.shields.io/github/followers/kuronekozero?label=Followers&style=flat-square&color=0969da&labelColor=eaeef2" /></picture></a>
-</p>
-
 </div>
