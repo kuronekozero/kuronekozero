@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kuronekozero/telegram-translator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-telegram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-telegram-light.svg" /><img width="416" alt="telegram-translator" src="assets/repo-telegram-light.svg" /></picture></a>&#160;&#160;<a href="https://github.com/kuronekozero/ReceiptScanningAppVkusVill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-vkusvill-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-vkusvill-light.svg" /><img width="416" alt="ReceiptScanningAppVkusVill" src="assets/repo-vkusvill-light.svg" /></picture></a>
+  <a href="https://github.com/kuronekozero/telegram-translator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-telegram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-telegram-light.svg" /><img width="416" alt="telegram-translator" src="assets/repo-telegram-light.svg" /></picture></a>&#160;&#160;<a href="https://github.com/kuronekozero/ReceiptScanningApp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-vkusvill-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-vkusvill-light.svg" /><img width="416" alt="ReceiptScanningAppVkusVill" src="assets/repo-vkusvill-light.svg" /></picture></a>
 </p>
 
 <br />
