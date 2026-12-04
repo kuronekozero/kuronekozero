@@ -1,49 +1,33 @@
 <div align="center">
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img width="844" alt="kuronekozero — This GitHub is a War Crime" src="assets/header-light.svg" />
-  </picture>
+  <img width="844" alt="kuronekozero — This GitHub is a War Crime" src="assets/header.svg" />
 </p>
 
 <br />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/quote-light.svg" />
-    <img width="460" alt="For money, I'd do anything—even get a job." src="assets/quote-light.svg" />
-  </picture>&#160;&#160;<img src="terry.jpg" width="136" height="136" alt="Terry" />
+  <img width="460" alt="For money, I'd do anything—even get a job." src="assets/quote.svg" />&#160;&#160;<img src="terry.jpg" width="136" height="136" alt="Terry" />
 </p>
 
 <br />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-repos-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-repos-light.svg" />
-    <img width="844" alt="Repositories" src="assets/divider-repos-light.svg" />
-  </picture>
+  <img width="844" alt="Repositories" src="assets/divider-repos.svg" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/kuronekozero/TimeFence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-timefence-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-timefence-light.svg" /><img width="416" alt="TimeFence" src="assets/repo-timefence-light.svg" /></picture></a>&#160;&#160;<a href="https://github.com/kuronekozero/NotBought"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-notbought-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-notbought-light.svg" /><img width="416" alt="NotBought" src="assets/repo-notbought-light.svg" /></picture></a>
+  <a href="https://github.com/kuronekozero/TimeFence"><img width="416" alt="TimeFence" src="assets/repo-timefence.svg" /></a>&#160;&#160;<a href="https://github.com/kuronekozero/NotBought"><img width="416" alt="NotBought" src="assets/repo-notbought.svg" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kuronekozero/telegram-translator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-telegram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-telegram-light.svg" /><img width="416" alt="telegram-translator" src="assets/repo-telegram-light.svg" /></picture></a>&#160;&#160;<a href="https://github.com/Moe-DB/Moe-DB.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-moedb-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-moedb-light.svg" /><img width="416" alt="Moe-DB.github.io" src="assets/repo-moedb-light.svg" /></picture></a>
+  <a href="https://github.com/kuronekozero/telegram-translator"><img width="416" alt="telegram-translator" src="assets/repo-telegram.svg" /></a>&#160;&#160;<a href="https://github.com/Moe-DB/Moe-DB.github.io"><img width="416" alt="Moe-DB.github.io" src="assets/repo-moedb.svg" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-analytics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-analytics-light.svg" />
-    <img width="844" alt="Analytics" src="assets/divider-analytics-light.svg" />
-  </picture>
+  <img width="844" alt="Analytics" src="assets/divider-analytics.svg" />
 </p>
 
 <p align="center">
@@ -51,25 +35,17 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuronekozero&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuronekozero&theme=default" /><img width="844" alt="GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuronekozero&theme=default" /></picture>
+  <img width="844" alt="GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuronekozero&theme=transparent" />
 </p>
 
 <br />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-stack-light.svg" />
-    <img width="844" alt="Stack" src="assets/divider-stack-light.svg" />
-  </picture>
+  <img width="844" alt="Stack" src="assets/divider-stack.svg" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-    <img width="844" alt="Python, Kotlin, C#, HTML, CSS, JavaScript, PowerShell" src="assets/stack-light.svg" />
-  </picture>
+  <img width="844" alt="Python, Kotlin, C#, HTML, CSS, JavaScript, PowerShell" src="assets/stack.svg" />
 </p>
 
 </div>

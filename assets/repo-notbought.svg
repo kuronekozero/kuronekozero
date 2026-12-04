@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="114" viewBox="0 0 416 114" fill="none">
+  <rect x="4" y="4" width="412" height="110" rx="4" fill="#8B949E" fill-opacity="0.16"/>
+  <rect x="0.75" y="0.75" width="410.5" height="108.5" rx="4" fill="#8B949E" fill-opacity="0.06" stroke="#8B949E" stroke-opacity="0.38" stroke-width="1.5"/>
+  <rect x="1" y="1" width="410" height="3" fill="#a371f7"/>
+  <text x="16" y="30" fill="#4894E0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">NotBought</text>
+  <rect x="329" y="15" width="67" height="20" rx="2" fill="#8B949E" fill-opacity="0.10" stroke="#8B949E" stroke-opacity="0.38"/>
+  <rect x="336" y="21.5" width="7" height="7" fill="#a371f7"/>
+  <text x="348" y="28.5" fill="#737B84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Kotlin</text>
+  <text x="16" y="54" fill="#737B84" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Mobile app for tracking money saved by not buying</text>
+  <text x="16" y="71" fill="#737B84" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">unnecessary things.</text>
+  <line x1="16" y1="84" x2="396" y2="84" stroke="#8B949E" stroke-opacity="0.28"/>
+  <text x="16" y="100" fill="#848D97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">kuronekozero/NotBought</text>
+  <text x="396" y="100" text-anchor="end" fill="#848D97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">↗ repo</text>
+</svg>
